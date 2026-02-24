@@ -119,14 +119,26 @@ button:hover,
 picture img {
   width: 100%;
 }
-.attribution {
+.footer {
   text-align: center;
-  margin: 2rem 0;
+  padding: 2rem 1rem;
+  background-color: hsl(228, 45%, 10%); /* тёмный фон */
   color: #cfcfcf;
   font-size: 1.2rem;
+  font-family: "Montserrat", sans-serif;
+  border-radius: 1rem 1rem 0 0; /* скругление верхних углов футера */
+  margin-top: 3rem;
 }
-.attribution a {
+
+.footer a {
   color: hsl(228, 45%, 44%);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: hsl(228, 70%, 50%);
 }
 
 @media (min-width: 768px) {
